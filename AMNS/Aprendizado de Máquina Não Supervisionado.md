@@ -1,0 +1,3 @@
+# Introdução
+O aprendizado de máquina não supervisionado é um paradigma de aprendizado de máquina que consiste no treinamento de uma máquina para realizar uma determinada tarefa, sem que haja a figura do professor, como acontece no [[Aprendizado de Máquina Supervisionado]]. Sendo assim, o modelo não recebe uma mensagem de erro supervisionado, que indicaria estar trilhando o caminho certo ou errado. Sendo assim, a única coisa que existe à disposição da máquina é o próprio conjunto de dados, sendo designado a ela o papel de localizar e aprender regularidades estatísticas no conjunto de treinamento.
+![[image-19.png]]

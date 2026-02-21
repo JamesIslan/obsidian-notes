@@ -1,0 +1,2 @@
+# Introdução
+O Soft K-Means é uma alternativa ao [[K-Means]] clássico mas com uma nova funcionalidade: a possibilidade de estabelecer porcentagens de pertencimento. Enquanto no k-means tradicional um ponto só pode estar vinculado a um único cluster, no Soft K-Means cada ponto tem probabilidades de pertencimento a cada cluster.

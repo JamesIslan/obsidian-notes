@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "d27575940267c07d",
+    "type": "split",
+    "children": [
+      {
+        "id": "6bbeb2208d39afb3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3c27dcf2154637c",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "042ff406a35c8200",
+    "type": "split",
+    "children": [
+      {
+        "id": "62d8762eac44dbe2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2e344ba63aeefafd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "411c9ce1457ac904",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "t-sne",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byModifiedTime"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f6fdd633b61f0f38",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 294.5,
+    "collapsed": true
+  },
+  "right": {
+    "id": "7d9e4182bbd0aa6b",
+    "type": "split",
+    "children": [
+      {
+        "id": "b47cf8699929fa1b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "48713714418fbd0c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AMNS/Normalização.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Normalização"
+            }
+          },
+          {
+            "id": "a8a452504605ec2b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "AMNS/Aula 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Aula 1"
+            }
+          },
+          {
+            "id": "8cd6e0a200c25454",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "32415fae796c0aa7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a50c7de155c2bd03",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "AMNS/Conectividade.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Conectividade"
+            }
+          },
+          {
+            "id": "0b72b38b23c1ec31",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 220.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
+      "callout-manager:Insert Callout": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c3c27dcf2154637c",
+  "lastOpenFiles": [
+    "Java/Spring/@Service.md",
+    "Java/Garbage Collector.md",
+    "Java/Spring/@RestController.md",
+    "Java/Spring/@Autowired.md",
+    "Java/Spring/@Bean.md",
+    "Java/Spring/@Configuration.md",
+    "Java/Spring/@RequestMapping().md",
+    "Java/Untitled.md",
+    "Java/Stack.md",
+    "Java/Spring",
+    "Java/Heap.md",
+    "Java/Set.md",
+    "Java/Generics.md",
+    "Java/Records.md",
+    "Java/Stream API.md",
+    "Java/Interface.md",
+    "Java/Method Reference.md",
+    "Java/Map.md",
+    "Java/Queue.md",
+    "Java/List.md",
+    "AMNS/Agrupamento Fuzzy.md",
+    "Java",
+    "AMNS/Ortogonalidade Provável.md",
+    "AMNS/Entropia.md",
+    "AMNS/Informação.md",
+    "AMNS/t-SNE.md",
+    "AMNS/Perplexidade.md",
+    "src/image-20.png",
+    "src/image-19.png",
+    "AMNS/Distribuição gaussiana.md",
+    "AMNS/src/image-43.png",
+    "src/image-18.png",
+    "src/image-17.png",
+    "src/image-16.png",
+    "src/image-15.png",
+    "src/image-14.png",
+    "src/image-13.png",
+    "src/image-12.png",
+    "src",
+    "FMCII/src",
+    "FMCII",
+    "AMNS/src",
+    "AMNS"
+  ]
+}

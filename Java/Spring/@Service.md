@@ -1,0 +1,2 @@
+# Introdução
+O `@Service` é uma anotação do Spring que diz que uma determinada classe Java é um Service, ou seja, irá realiza o processamento das requisições redirecionadas pelo Controller. Dessa forma, o Service torna-se "submisso" ao Controller.

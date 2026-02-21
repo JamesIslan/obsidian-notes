@@ -1,0 +1,3 @@
+# Introdução
+A esparsidade é um exemplo de [[Maldição da Dimensionalidade]]. Na esparsidade, o volume do espaço de dados cresce exponencialmente com o aumento das dimensões. Sendo assim, para manter a mesma densidade estatística que possuímos num espaço $d+1$ dimensional, a quantidade de dados necessária é exponencialmente maior do que em $d$.
+Uma outra coisa causada pela esparsidade é a concentração de dados nas bordas do espaço de dados. Quando maior a quantidade de dimensões, mais os valores se concentram nas bordas.

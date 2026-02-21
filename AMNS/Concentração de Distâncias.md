@@ -1,0 +1,2 @@
+# Introdução
+A concentração de distâncias é um exemplo de [[Maldição da Dimensionalidade]]. Ela descreve o comportamento de pontos em um espaço de muitas dimensões. Naturalmente, conforme a dimensionalidade aumenta, as distâncias entre os pontos tende a se estabilizar ao redor de um valor. Desta forma, métodos de clusterização que estão fortemente baseados na métrica de distância começam a perder a sua eficácia.

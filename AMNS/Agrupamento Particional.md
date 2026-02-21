@@ -1,0 +1,2 @@
+# Introdução
+O agrupamento particional é uma abordagem de agrupamento de dados utilizado em aprendizado de máquina. Seu objetivo principal é decompor um conjunto de dados em um número pré-definido de clusters (grupos).
